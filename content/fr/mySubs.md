@@ -1,0 +1,1 @@
+MySubs reçoit le titre ou l’identifiant de l’œuvre, la langue et, pour une série, les numéros de saison et d’épisode. Le lien mène à son site officiel. Nous n’avons pas identifié de page de confidentialité dédiée.

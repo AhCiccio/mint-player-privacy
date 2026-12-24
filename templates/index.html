@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ labels.title }} · {{ app.name }}</title>
+  <link rel="stylesheet" href="style.css">
+  {% for code, page in pages.items() %}
+  <link rel="alternate" hreflang="{{ code }}" href="{{ page }}">
+  {% endfor %}
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <img src="logo.svg" width="100" height="42" alt="{{ app.name }}">
+      <nav aria-label="{{ labels.language }}">
+        {% for code, page in pages.items() %}
+        <a href="{{ page }}" lang="{{ code }}" hreflang="{{ code }}" aria-label="{{ locales[code].name }}"
+           {% if code == lang %}aria-current="page"{% endif %}>{{ code|upper }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <nav class="contents" aria-label="{{ labels.contents }}">
+      <strong>{{ labels.contents }}</strong>
+      <a href="#mintPlayer">{{ app.name }}</a>
+      {% for group in groups %}
+      <a href="#{{ group }}">{{ labels[group] }}</a>
+      {% endfor %}
+    </nav>
+    <main>
+      <article id="mintPlayer">
+        <span class="brand">{{ app.name }}</span>
+        <h1>{{ labels.title }}</h1>
+        {{ body|safe }}
+      </article>
+      <h2 class="providers">{{ labels.providers }}</h2>
+      <p>{{ labels.explanation }}</p>
+      {% for group, services in groups.items() %}
+      <section id="{{ group }}">
+        <h3>{{ labels[group] }}</h3>
+        {% for service in services %}
+        <article id="{{ service.id }}">
+          <h4>{{ service.name }}</h4>
+          {{ service.body|safe }}
+          <a href="{{ service.url }}" aria-label="{{ service.name }} — {{ labels.website if service.type|default('policy') == 'website' else labels.policy }}">
+            {{ labels.website if service.type|default('policy') == 'website' else labels.policy }} <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+        {% endfor %}
+      </section>
+      {% endfor %}
+      <footer><a href="#mintPlayer">{{ labels.top }} ↑</a></footer>
+    </main>
+  </div>
+</body>
+</html>

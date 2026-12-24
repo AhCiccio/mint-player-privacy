@@ -1,0 +1,55 @@
+:root {
+  font: 100%/1.65 system-ui, sans-serif;
+  color: #172436;
+  background: #f8fafb;
+  --mint: #006c61;
+  --rule: #d3dfe2;
+}
+body, h1, h2, h3, h4, p { margin: 0 }
+.wrap { width: min(1080px, 90%); margin: auto }
+header { background: #0b1524; color: white }
+.bar, .bar nav { display: flex; align-items: center }
+.bar { justify-content: space-between; padding: 20px 0 }
+.bar nav { gap: 4px }
+.bar a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: .86rem;
+  color: inherit;
+  text-decoration: none;
+}
+.bar a:hover { background: #24354c }
+.bar a[aria-current] { background: #60edd7; color: #081726 }
+.layout { display: grid; grid-template-columns: 23% 1fr; gap: 7%; padding-block: 4rem }
+.contents { position: sticky; top: 2rem; align-self: start }
+.contents a { display: block; padding: .65rem 0; border-bottom: 1px solid var(--rule) }
+.brand, .contents strong, h3 {
+  color: var(--mint);
+  font-size: .85rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+h1, h2, h4 { line-height: 1.17; letter-spacing: -.035em; text-wrap: balance }
+h1 { margin: .55rem 0 1.6rem; font-size: clamp(2rem, 5vw, 3.6rem) }
+h2 { font-size: 1.42rem; margin-top: 2rem }
+p { margin: .75rem 0; color: #34475b; font-size: 1.06rem }
+a { color: var(--mint); font-weight: 600; text-underline-offset: .22em }
+a:hover { text-decoration-thickness: 2px }
+a:focus-visible { outline: 3px solid #278de5; outline-offset: 3px }
+:target { scroll-margin-top: 2rem }
+main { min-width: 0; overflow-wrap: anywhere }
+.providers { border-top: 2px solid var(--mint); padding-top: 2rem; margin-top: 3rem; font-size: 2rem }
+section { margin-top: 2.4rem }
+h3 { padding-bottom: .6rem }
+section article, footer { padding: 1.4rem 0; border-top: 1px solid var(--rule) }
+h4 { font-size: 1.3rem }
+@media (max-width: 760px) {
+  .layout { display: block; padding-block: 1.6rem }
+  .contents { position: static; margin-bottom: 2rem }
+  .bar { padding: 14px 0 }
+  .bar img { width: 78px; height: auto }
+}

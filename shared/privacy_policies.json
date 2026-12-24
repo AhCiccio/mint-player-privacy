@@ -1,0 +1,50 @@
+{
+  "mintPlayer": {
+    "name": "Mint Player",
+    "url": "https://ahciccio.github.io/mint-player-privacy/",
+    "status": "placeholder"
+  },
+  "metadata": {
+    "tmdb": {
+      "name": "The Movie Database (TMDB)",
+      "url": "https://www.themoviedb.org/privacy-policy"
+    },
+    "wikimedia": {
+      "name": "Wikimedia Foundation",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr"
+    }
+  },
+  "subtitles": {
+    "theSubtitleDb": {
+      "name": "The Subtitle DB",
+      "url": "https://thesubtitledb.org/privacy"
+    },
+    "mySubs": {
+      "name": "MySubs",
+      "url": "https://mysubs.org/",
+      "type": "website"
+    },
+    "openSubtitles": {
+      "name": "OpenSubtitles",
+      "url": "https://www.opensubtitles.com/en/privacy/"
+    }
+  },
+  "demo": {
+    "mux": {
+      "name": "Mux",
+      "url": "https://www.mux.com/privacy"
+    },
+    "blender": {
+      "name": "Blender Foundation",
+      "url": "https://blender.org/privacy-policy"
+    },
+    "w3c": {
+      "name": "W3C",
+      "url": "https://www.w3.org/policies/privacy/"
+    },
+    "unifiedStreaming": {
+      "name": "Unified Streaming",
+      "url": "https://www.unified-streaming.com/privacy"
+    }
+  }
+}
