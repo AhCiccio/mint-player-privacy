@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ lang }}">
+<html lang="{{ lang }}" dir="{{ 'rtl' if lang in ('ar', 'he') else 'ltr' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,12 +14,15 @@
   <header>
     <div class="wrap bar">
       <img src="logo.svg" width="100" height="42" alt="{{ app.name }}">
-      <nav aria-label="{{ labels.language }}">
+      <details>
+        <summary aria-label="{{ labels.language }} · {{ labels.name }}">{{ labels.name }}</summary>
+        <nav aria-label="{{ labels.language }}">
         {% for code, page in pages.items() %}
         <a href="{{ page }}" lang="{{ code }}" hreflang="{{ code }}" aria-label="{{ locales[code].name }}"
-           {% if code == lang %}aria-current="page"{% endif %}>{{ code|upper }}</a>
+           {% if code == lang %}aria-current="page"{% endif %}><bdi>{{ locales[code].name }}</bdi></a>
         {% endfor %}
-      </nav>
+        </nav>
+      </details>
     </div>
   </header>
   <div class="wrap layout">
@@ -35,6 +38,10 @@
         <span class="brand">{{ app.name }}</span>
         <h1>{{ labels.title }}</h1>
         {{ body|safe }}
+        <p>{{ labels.policy }} :
+          <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon</a> ·
+          <a href="https://policies.google.com/privacy">Google Play / YouTube</a>
+        </p>
       </article>
       <h2 class="providers">{{ labels.providers }}</h2>
       <p>{{ labels.explanation }}</p>
@@ -52,7 +59,10 @@
         {% endfor %}
       </section>
       {% endfor %}
-      <footer><a href="#mintPlayer">{{ labels.top }} ↑</a></footer>
+      <footer>
+        <a href="#mintPlayer">{{ labels.top }} ↑</a>
+        <p>{{ hosting }} <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub · {{ labels.policy }}</a></p>
+      </footer>
     </main>
   </div>
 </body>

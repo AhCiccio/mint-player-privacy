@@ -1,0 +1,1 @@
+MySubs ontvangt de titel of ID, de taal en bij series de nummers van het seizoen en de aflevering. De link opent de officiële website van de dienst. We hebben geen afzonderlijk privacybeleid kunnen vinden.

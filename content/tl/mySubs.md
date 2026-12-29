@@ -1,0 +1,1 @@
+Natatanggap ng MySubs ang pamagat o ID, ang wika at, para sa mga serye, ang mga numero ng season at episode. Binubuksan ng link ang opisyal na website nito. Wala kaming nakitang patakaran sa pagkapribado na nakalaan para sa serbisyong ito.

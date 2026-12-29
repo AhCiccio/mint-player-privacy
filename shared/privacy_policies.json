@@ -1,8 +1,7 @@
 {
   "mintPlayer": {
     "name": "Mint Player",
-    "url": "https://ahciccio.github.io/mint-player-privacy/",
-    "status": "placeholder"
+    "url": "https://ahciccio.github.io/mint-player-privacy/"
   },
   "metadata": {
     "tmdb": {
@@ -11,7 +10,7 @@
     },
     "wikimedia": {
       "name": "Wikimedia Foundation",
-      "url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr"
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy"
     }
   },
   "subtitles": {

@@ -1,4 +1,4 @@
-**Borrador · 24 de diciembre de 2026**
+**29 de diciembre de 2026**
 
 Mint Player reproduce contenidos de las fuentes que configuras. Puedes usar la aplicación sin crear una cuenta de Mint Player. Tu dispositivo se conecta directamente a los servicios que se describen a continuación.
 
@@ -18,13 +18,16 @@ Mint Player utiliza TMDB y Wikimedia para las fichas de películas. La aplicaci�
 
 La demostración y la búsqueda de subtítulos en línea tienen avisos independientes. Puedes cancelar cualquiera de ellos y seguir reproduciendo tus contenidos. Si guardas un proveedor de subtítulos para una serie, las búsquedas pueden repetirse automáticamente en los siguientes episodios. Para detenerlas, selecciona **Subtítulos → Retirar mi consentimiento** en el reproductor del perfil correspondiente.
 
-Los tráileres se abren en una aplicación externa. La tienda de tu dispositivo gestiona las compras y su restauración según sus propias condiciones.
+Los tráileres se abren en una aplicación externa que recibe el enlace de YouTube del vídeo.
 
-## Eliminación y contacto
+## Premium, suscripciones y prueba gratuita
+
+Según la versión, Amazon Appstore o Google Play gestiona los pagos, la renovación de las suscripciones y la restauración de las compras, incluido el acceso de por vida cuando esté disponible. Para comprobar tu acceso, el reproductor procesa el identificador de cuenta y los recibos de Amazon o los tokens de compra de Google Play. No recibe el número de tu tarjeta.
+
+La prueba gratuita de tres días no se renueva automáticamente. En Amazon el reproductor usa la fecha del recibo de la compra gratuita para determinar el inicio de la prueba. En Google Play el plazo comienza con la instalación; el reproductor guarda localmente las fechas de inicio de la prueba y de la última comprobación. Borrar los datos de la aplicación no cancela la suscripción. Puedes gestionarla en tu tienda.
+
+## Eliminación de datos locales
 
 Puedes eliminar una fuente en **Fuentes**. Para eliminar todos los datos locales de Mint Player, borra los datos de la aplicación en los ajustes de tu dispositivo. Elimina las copias exportadas por separado. Estas acciones no eliminan los datos en poder de los proveedores.
 
-Para solicitar el acceso, la rectificación o la eliminación de tus datos, contacta con el editor. También puedes acudir a la autoridad de protección de datos de tu país.
-
-**Editor:** [por completar]  
-**Contacto:** [por completar]
+El editor no dispone de una copia remota de tu biblioteca que pueda borrar. Para consultar los datos que conservan otros servicios, dirígete a ellos. Para cualquier pregunta sobre privacidad, utiliza el contacto de asistencia de la ficha de Mint Player en tu tienda.

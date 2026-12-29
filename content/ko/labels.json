@@ -1,0 +1,14 @@
+{
+  "name": "한국어",
+  "language": "언어",
+  "contents": "목차",
+  "title": "개인정보 처리방침",
+  "providers": "외부 서비스",
+  "explanation": "아래 요약은 Mint Player가 각 서비스와 통신하는 방식을 설명합니다. 데이터 처리 및 보관 방식은 각 서비스 제공업체의 문서를 참조하세요.",
+  "metadata": "영화 정보",
+  "subtitles": "온라인 자막",
+  "demo": "데모",
+  "policy": "개인정보 처리방침",
+  "website": "공식 웹사이트",
+  "top": "맨 위로"
+}

@@ -8,20 +8,27 @@
 body, h1, h2, h3, h4, p { margin: 0 }
 .wrap { width: min(1080px, 90%); margin: auto }
 header { background: #0b1524; color: white }
-.bar, .bar nav { display: flex; align-items: center }
-.bar { justify-content: space-between; padding: 20px 0 }
-.bar nav { gap: 4px }
+.bar { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; position: relative }
+summary { cursor: pointer; min-height: 44px; line-height: 44px; padding-inline: 1rem; border: 1px solid #728596; border-radius: .6rem }
+.bar nav {
+  position: absolute; z-index: 1; inset-inline-end: 0; top: 100%;
+  width: min(100%, 34rem); background: #0b1524; padding: .6rem;
+  box-sizing: border-box; border-radius: 0 0 .75rem .75rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 4px; max-height: 65vh; overflow-y: auto;
+}
 .bar a {
   display: grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  font-size: .86rem;
+  min-height: 44px;
+  border-radius: .4rem;
   color: inherit;
   text-decoration: none;
 }
 .bar a:hover { background: #24354c }
+.bar :focus-visible { outline: 2px solid white; outline-offset: 1px }
+.contents { overflow-wrap: anywhere }
+:is(:lang(ar), :lang(he), :lang(hi)) :is(h1,h2,h3,h4,.brand,.contents strong) { letter-spacing: normal; line-height: 1.5 }
 .bar a[aria-current] { background: #60edd7; color: #081726 }
 .layout { display: grid; grid-template-columns: 23% 1fr; gap: 7%; padding-block: 4rem }
 .contents { position: sticky; top: 2rem; align-self: start }

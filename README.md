@@ -6,7 +6,7 @@ Avec [uv](https://docs.astral.sh/uv/), lancer à la racine du dépôt :
 uv run --locked build.py
 ```
 
-Ouvrir `dist/index.html` dans un navigateur. Seul le contenu de `dist/` est destiné à la publication. La page française est `index.html`, les autres pages sont `en.html` et `es.html`. La navigation fonctionne sans JavaScript, y compris en local.
+Ouvrir `dist/index.html` dans un navigateur. Seul le contenu de `dist/` est destiné à la publication. Le français utilise `index.html`, les 20 autres langues `<code>.html`. La navigation fonctionne sans JavaScript, y compris en local. L’arabe et l’hébreu se lisent de droite à gauche.
 
 ## Modifier les textes
 
@@ -15,8 +15,10 @@ Ouvrir `dist/index.html` dans un navigateur. Seul le contenu de `dist/` est dest
 - `content/<langue>/labels.json` : libellés de navigation et titres des groupes.
 - `shared/privacy_policies.json` : noms, liens et ordre des fournisseurs. Le type `website` indique une page d’accueil. Les autres liens désignent des politiques de confidentialité.
 
-Pour proposer une nouvelle langue sur le site, dupliquer un dossier de `content/`, le renommer avec son code de langue et traduire son contenu. Relancer le générateur. Une traduction manquante ou vide interrompt la génération.
+Pour ajouter une langue, dupliquer un dossier de `content/`, le renommer avec son code de langue et traduire son contenu ainsi que la notice de `hosting.json`. Relancer le générateur. Une traduction manquante ou vide interrompt la génération.
 
 ## Avant publication
 
-Compléter l’identité et le contact de l’éditeur, vérifier les textes, les bases légales, les durées de conservation, les transferts éventuels et les pratiques de l’hébergeur. Actualiser les dates et retirer les mentions de brouillon dans chaque langue. Une fois l’adresse publique connue, renseigner `mintPlayer.url` et retirer `mintPlayer.status` dans le JSON, puis reconstruire l’application.
+Vérifier que l’assistance sur chaque fiche de boutique reçoit les questions de confidentialité. Revoir les traitements, les durées, les transferts et les pratiques des fournisseurs et de l’hébergeur. Actualiser les dates et vérifier les liens dans les 21 langues.
+
+Un push sur `main` déclenche le workflow Pages pour <https://ahciccio.github.io/mint-player-privacy/>. Vérifier le déploiement avant de livrer l’application. Gradle intègre le JSON du sous-module à la compilation. Les codes QR du lecteur utilisent la racine en français et `<code>.html` pour les autres langues.

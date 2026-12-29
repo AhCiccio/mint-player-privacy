@@ -21,6 +21,9 @@ def build():
     policies = read_json(ROOT / "shared/privacy_policies.json")
     app = policies.pop("mintPlayer")
     locales = {p.parent.name: read_json(p) for p in sorted((ROOT / "content").glob("*/labels.json"))}
+    hosting = read_json(ROOT / "hosting.json")
+    if locales.keys() != hosting.keys():
+        raise ValueError(f"Missing locale or hosting notice: {locales.keys() ^ hosting.keys()}")
     pages = {code: "index.html" if code == DEFAULT else f"{code}.html" for code in locales}
     if DEFAULT not in pages:
         raise ValueError(f"Missing default language: {DEFAULT}")
@@ -31,12 +34,16 @@ def build():
     rendered = {}
     for code, labels in locales.items():
         folder = ROOT / "content" / code
+        if labels.keys() != locales[DEFAULT].keys() or not all(
+            isinstance(value, str) and value.strip() for value in [*labels.values(), hosting[code]]
+        ):
+            raise ValueError(f"Incomplete labels or hosting notice: {code}")
 
         def article(key):
             path = folder / f"{key}.md"
             text = path.read_text(encoding="utf-8").strip()
-            if not text:
-                raise ValueError(f"Empty policy: {path}")
+            if not text or "{{" in text or "[à compléter]" in text:
+                raise ValueError(f"Incomplete policy: {path}")
             return markdown.render(text)
 
         groups = {}
@@ -49,7 +56,7 @@ def build():
                 groups[group].append(dict(provider, id=key, body=article(key)))
         rendered[pages[code]] = template.render(
             lang=code, labels=labels, locales=locales, pages=pages, app=app,
-            body=article("mintPlayer"), groups=groups,
+            body=article("mintPlayer"), groups=groups, hosting=hosting[code],
         )
 
     OUT.mkdir(exist_ok=True)

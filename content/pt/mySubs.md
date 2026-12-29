@@ -1,0 +1,1 @@
+O MySubs recebe o título ou o identificador, o idioma e, no caso de séries, os números da temporada e do episódio. O link abre o site oficial do serviço. Não encontramos uma política de privacidade específica.

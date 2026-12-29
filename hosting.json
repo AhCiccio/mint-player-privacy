@@ -1,0 +1,23 @@
+{
+  "ar": "يسجّل GitHub Pages عنوان IP عند زيارة هذا الموقع لأغراض أمنية.",
+  "cs": "GitHub Pages při návštěvě tohoto webu z bezpečnostních důvodů zaznamenává vaši IP adresu.",
+  "de": "GitHub Pages protokolliert beim Besuch dieser Website aus Sicherheitsgründen Ihre IP-Adresse.",
+  "el": "Το GitHub Pages καταγράφει τη διεύθυνση IP σας για λόγους ασφαλείας όταν επισκέπτεστε αυτόν τον ιστότοπο.",
+  "en": "GitHub Pages logs your IP address for security when you visit this site.",
+  "es": "GitHub Pages registra tu dirección IP por motivos de seguridad cuando visitas este sitio.",
+  "fr": "Lorsque vous consultez ce site, GitHub Pages enregistre votre adresse IP à des fins de sécurité.",
+  "he": "בעת ביקור באתר זה, GitHub Pages מתעד את כתובת ה־IP שלך לצורכי אבטחה.",
+  "hi": "इस साइट पर आने पर GitHub Pages सुरक्षा के लिए आपका IP पता दर्ज करता है।",
+  "it": "Quando visiti questo sito, GitHub Pages registra il tuo indirizzo IP per motivi di sicurezza.",
+  "ja": "このサイトにアクセスすると、GitHub Pages はセキュリティのために IP アドレスを記録します。",
+  "kk": "Осы сайтқа кіргенде GitHub Pages қауіпсіздік мақсатында IP мекенжайыңызды тіркейді.",
+  "ko": "이 사이트에 방문하면 GitHub Pages에서 보안을 위해 IP 주소를 기록합니다.",
+  "kw": "Pan wrewgh hwi vysytya an wiasva ma, GitHub Pages a wra kovskrifa agas trigva IP rag sekerder.",
+  "nl": "GitHub Pages registreert bij een bezoek aan deze site je IP-adres voor de beveiliging.",
+  "pl": "Podczas odwiedzin tej witryny GitHub Pages rejestruje Twój adres IP ze względów bezpieczeństwa.",
+  "pt": "Quando você visita este site, o GitHub Pages registra seu endereço IP por motivos de segurança.",
+  "ru": "При посещении этого сайта GitHub Pages записывает ваш IP-адрес в целях безопасности.",
+  "tl": "Itinatala ng GitHub Pages ang iyong IP address para sa seguridad kapag binisita mo ang site na ito.",
+  "vi": "Khi bạn truy cập trang này, GitHub Pages ghi lại địa chỉ IP của bạn vì lý do bảo mật.",
+  "zh": "当您访问本网站时，GitHub Pages 会出于安全目的记录您的 IP 地址。"
+}

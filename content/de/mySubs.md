@@ -1,0 +1,1 @@
+MySubs erhält den Titel oder die ID, die Sprache und bei Serien die Staffel- und Folgennummern. Der Link öffnet die offizielle Website des Dienstes. Wir konnten keine eigene Datenschutzerklärung finden.

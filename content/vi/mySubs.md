@@ -1,0 +1,1 @@
+MySubs nhận được tên phim hoặc mã định danh, ngôn ngữ và cả số thứ tự mùa và tập nếu là phim dài tập. Liên kết sẽ mở trang web chính thức của dịch vụ. Chúng tôi chưa tìm thấy chính sách quyền riêng tư dành riêng cho dịch vụ này.
